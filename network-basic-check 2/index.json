@@ -1,0 +1,19 @@
+{
+  "title": "Network Basic Check",
+  "description": "Latihan simple cek IP, gateway, port, DNS, dan HTTP pakai command dasar networking",
+  "difficulty": "beginner",
+  "time": "15 minutes",
+  "details": {
+    "intro": { "text": "intro.md", "background": "background.sh" },
+    "steps": [
+      { "title": "Cek IP Address", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Cek Default Gateway", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Cari Port yang Listen", "text": "step3/text.md", "verify": "step3/verify.sh" },
+      { "title": "Resolve Nama Host", "text": "step4/text.md", "verify": "step4/verify.sh" },
+      { "title": "Tes Koneksi HTTP", "text": "step5/text.md", "verify": "step5/verify.sh" },
+      { "title": "Well-known Ports", "text": "step6/text.md", "verify": "step6/verify.sh" }
+    ],
+    "finish": { "text": "finish.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
