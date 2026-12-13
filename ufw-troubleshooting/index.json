@@ -1,0 +1,20 @@
+{
+  "title": "UFW & Troubleshooting Service Tidak Bisa Diakses",
+  "description": "Latihan firewall ufw (default deny) dan diagnosis: apakah masalahnya di firewall, service mati, atau service salah bind?",
+  "details": {
+    "intro": {
+      "text": "intro/text.md",
+      "background": "intro/background.sh",
+      "foreground": "intro/foreground.sh"
+    },
+    "steps": [
+      { "title": "Kondisi awal & klien simulasi", "text": "step1/text.md", "verify": "step1/verify.sh" },
+      { "title": "Aktifkan ufw (default deny)", "text": "step2/text.md", "verify": "step2/verify.sh" },
+      { "title": "Insiden 1: port 8080 timeout", "text": "step3/text.md", "verify": "step3/verify.sh" },
+      { "title": "Insiden 2: port 9090 refused", "text": "step4/text.md", "verify": "step4/verify.sh" },
+      { "title": "Tantangan: port 7070", "text": "step5/text.md", "verify": "step5/verify.sh" }
+    ],
+    "finish": { "text": "finish/text.md" }
+  },
+  "backend": { "imageid": "ubuntu" }
+}
